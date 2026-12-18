@@ -1,0 +1,12 @@
+{
+  "product": "LuVideo Studio",
+  "version": "2.1.0",
+  "author": "Lucas Pham",
+  "channel": "Portable · Windows x64",
+  "build_utc": "2026-12-18 04:53:19 UTC",
+  "build_ict": "2026-12-18 11:53:19",
+  "authenticode": "Unsigned",
+  "build_compiler": "14.2.0",
+  "build_linker": "GNU ld (GNU Binutils for Debian) 2.44",
+  "ui_runtime": "PowerShell 7 + WPF"
+}

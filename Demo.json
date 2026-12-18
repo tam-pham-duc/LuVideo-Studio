@@ -1,0 +1,12 @@
+{
+  "id":"BV18pyMzvEwj","title":"公路求生榜一 · Season 3 (DEMO)","uploader":"Bilibili · dữ liệu mẫu","duration":9160,"thumbnail":"https://example.invalid/demo.jpg",
+  "formats":[
+    {"format_id":"30216","url":"https://example.invalid/a","ext":"m4a","vcodec":"none","acodec":"mp4a.40.2","abr":66,"filesize_approx":75015127},
+    {"format_id":"30280","url":"https://example.invalid/a","ext":"m4a","vcodec":"none","acodec":"mp4a.40.2","abr":93,"filesize_approx":106776658},
+    {"format_id":"30016","url":"https://example.invalid/v","ext":"mp4","vcodec":"avc1.640033","acodec":"none","width":640,"height":360,"fps":30,"vbr":378,"filesize_approx":432831160},
+    {"format_id":"30064","url":"https://example.invalid/v","ext":"mp4","vcodec":"avc1.640033","acodec":"none","width":1280,"height":720,"fps":30,"vbr":1055,"filesize_approx":1202590843},
+    {"format_id":"30080","url":"https://example.invalid/v","ext":"mp4","vcodec":"avc1.640033","acodec":"none","width":1920,"height":1080,"fps":30,"vbr":2222,"filesize_approx":2544768123},
+    {"format_id":"30077","url":"https://example.invalid/v","ext":"mp4","vcodec":"hvc1.1.6.L150","acodec":"none","width":1920,"height":1080,"fps":30,"vbr":1047,"filesize_approx":1202590843},
+    {"format_id":"100026","url":"https://example.invalid/v","ext":"mp4","vcodec":"av01.0.08M.08","acodec":"none","width":1920,"height":1080,"fps":30,"vbr":919,"filesize_approx":1051694200}
+  ]
+}
